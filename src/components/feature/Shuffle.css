@@ -1,0 +1,23 @@
+.shuffle-parent {
+  display: inline-block;
+  white-space: nowrap;
+  will-change: contents;
+  line-height: 1.15;
+  /* Pixel arcade font, with monospace fallback so width stays stable while scrambling */
+  font-family: 'Press Start 2P', 'Courier New', monospace;
+  text-transform: uppercase;
+  /* White text by default */
+  color: #ffffff;
+  /* Fluid size — pixel fonts read best a touch smaller */
+  font-size: clamp(0.85rem, 2.6vw, 2rem);
+  letter-spacing: 0.02em;
+  /* ALWAYS visible — no hidden state, no dependency on JS to reveal */
+  visibility: visible;
+}
+
+@media (max-width: 640px) {
+  .shuffle-parent {
+    white-space: normal;
+    word-break: break-word;
+  }
+}
